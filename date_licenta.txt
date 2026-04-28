@@ -1,18 +1,16 @@
-Afișăm datele inițiale: 
-    id  study_hours  ...  exam_score  stress_level
-0   1            2  ...          55          High
-1   2            5  ...          75           Low
-2   3            1  ...          45          High
-3   4            4  ...          70        Medium
-4   5            6  ...          85           Low
+Afișăm primele date procesate: 
+    id  study_hours  sleep_hours  social_media_hours  exam_score stress_level
+0   1            2            6                   5          55         High
+1   2            5            7                   2          75          Low
+2   3            1            5                   6          45         High
+3   4            4            6                   3          70       Medium
+4   5            6            8                   1          85          Low
 
-[5 rows x 6 columns]
+--- REZULTATE REGRESIE (PREDICȚIE NOTE) ---
+Scor R2: 0.989
+Eroare medie: 1.514 puncte
 
-Rezultate regresie: 
-Scor R2: 0.993
-Eroare medie: 1.213 puncte
-
- Clasificare bazată pe regresie
+--- REZULTATE CLASIFICARE BAZATĂ PE REGRESIE ---
 Acuratețe categorisire performanță: 0.950
 
 Raport detaliat:
