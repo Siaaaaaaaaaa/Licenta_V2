@@ -1,0 +1,11 @@
+Coloane detectate și curățate: 
+ ['id', 'study_hours', 'sleep_hours', 'social_media_hours', 'exam_score', 'stress_level']
+
+Primele rânduri: 
+    id  study_hours  sleep_hours  social_media_hours  exam_score stress_level
+0   1            2            6                   5          55         High
+1   2            5            7                   2          75          Low
+2   3            1            5                   6          45         High
+3   4            4            6                   3          70       Medium
+4   5            6            8                   1          85          Low
+

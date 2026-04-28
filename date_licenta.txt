@@ -1,0 +1,32 @@
+Afișăm primele date procesate: 
+    id  study_hours  sleep_hours  social_media_hours  exam_score stress_level
+0   1            2            6                   5          55         High
+1   2            5            7                   2          75          Low
+2   3            1            5                   6          45         High
+3   4            4            6                   3          70       Medium
+4   5            6            8                   1          85          Low
+
+--- REZULTATE REGRESIE (PREDICȚIE NOTE) ---
+Scor R2: 0.989
+Eroare medie: 1.514 puncte
+
+--- REZULTATE CLASIFICARE BAZATĂ PE REGRESIE ---
+Acuratețe categorisire performanță: 0.950
+
+Raport detaliat:
+                    precision    recall  f1-score   support
+
+  High Performance       0.80      1.00      0.89         4
+   Low Performance       1.00      1.00      1.00         8
+Medium Performance       1.00      0.88      0.93         8
+
+          accuracy                           0.95        20
+         macro avg       0.93      0.96      0.94        20
+      weighted avg       0.96      0.95      0.95        20
+
+Top factori care influențează nota la examen:
+social_media_hours    0.298461
+study_hours           0.249996
+stress_level          0.228487
+sleep_hours           0.216431
+id                    0.006625
