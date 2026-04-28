@@ -1,0 +1,27 @@
+Afișăm datele inițiale: 
+    id  study_hours  ...  exam_score  stress_level
+0   1            2  ...          55          High
+1   2            5  ...          75           Low
+2   3            1  ...          45          High
+3   4            4  ...          70        Medium
+4   5            6  ...          85           Low
+
+[5 rows x 6 columns]
+
+Rezultate regresie: 
+Scor R2: 0.993
+Eroare medie: 1.213 puncte
+
+ Clasificare bazată pe regresie
+Acuratețe categorisire performanță: 0.950
+
+Raport detaliat:
+                    precision    recall  f1-score   support
+
+  High Performance       1.00      0.75      0.86         4
+   Low Performance       1.00      1.00      1.00         8
+Medium Performance       0.89      1.00      0.94         8
+
+          accuracy                           0.95        20
+         macro avg       0.96      0.92      0.93        20
+      weighted avg       0.96      0.95      0.95        20
